@@ -1,0 +1,10 @@
+{
+  "cart.title": "سلة المشتريات",
+  "cart.empty": "سلتك فارغة",
+  "cart.greeting": "مرحبًا {name}، سعدنا بعودتك",
+  "cart.total": "الإجمالي: {amount} {currency}",
+  "cart.shipping": "الشحن مجاني للطلبات فوق {amount}",
+  "order.placed": "طلبك رقم {number} في الطريق إليك",
+  "order.items": "{count, plural, zero {لا منتجات} one {منتج واحد} two {منتجان} few {# منتجات} many {# منتجًا} other {# منتج}}",
+  "order.help": "راسلنا على {email}"
+}

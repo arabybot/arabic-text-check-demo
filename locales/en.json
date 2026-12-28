@@ -1,0 +1,10 @@
+{
+  "cart.title": "Your cart",
+  "cart.empty": "Your cart is empty",
+  "cart.greeting": "Hello {name}, welcome back",
+  "cart.total": "Total: {amount} {currency}",
+  "cart.shipping": "Free shipping on orders above {amount}",
+  "order.placed": "Order {number} is on its way",
+  "order.items": "{count, plural, one {# item} other {# items}}",
+  "order.help": "Write to us at {email}"
+}
