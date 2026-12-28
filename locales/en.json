@@ -6,5 +6,5 @@
   "cart.shipping": "Free shipping on orders above {amount}",
   "order.placed": "Order {number} is on its way",
   "order.items": "{count, plural, one {# item} other {# items}}",
-  "order.help": "Write to us at {email}"
+  "order.help": "Send your question to {email}"
 }
